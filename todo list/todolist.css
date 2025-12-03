@@ -1,0 +1,125 @@
+body{
+    font-family: sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background-image: url(./photo-1620121478247-ec786b9be2fa.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.container {
+    min-width: 600px;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 8px; 
+    box-shadow: 10px 10px 7px rgba(0, 0, 0, 0.1);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+h1{
+    text-align: center;
+    color: #eee;
+    margin-bottom: 20px;
+}
+
+.input-section {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+#newTask {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+button{
+    padding: 10px 15px;
+    background-color: #5cb85c;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+button:hover{
+    background-color: #5cb85c;
+}
+
+ul{
+    list-style-type: none;
+    padding: 0;
+}
+
+li{
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+li:last-child{
+    border-bottom: none;
+}
+
+li span{
+    flex-grow: 1;
+    font-size: 16px;
+}
+
+.delete-btn{
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+.delete-btn:hover{
+    background-color: #c9302c;
+}
+
+.completed{
+    text-decoration: line-through;
+    color: #888;
+}
+
+.container h1:hover{
+    text-decoration: underline red 3px;
+    color: aquamarine;
+}
+/*  Dizayn */
+
+
+
+.text{
+    color: cadetblue;
+    display: flex;
+    justify-content: center;
+    margin: 40px;
+    gap: 80px;
+    font-weight: 400px;
+}
+
+.card{
+    display: grid;
+    background-color: #ccc;
+}
+
+.card img{
+    border-radius: 50%;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .continer{
+            width: 200px;
+            height: 120px;
+        }
+        .step .active{
+            display: block;
+            /* padding: ; */
+        }
+        .steps{
+            display: none;
+        }
+        .steps{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="continer">
+        <div class="step active" style="width: 150px; height: 100px; background-color: green;" id="step">th</div>
+        <div class="steps" style="width: 150px; height: 100px; background-color: blue;" id="step">htr</div>
+        <div class="steps" style="width: 150px; height: 100px; background-color: yellow;" id="step">htr</div>
+        <button onclick="oncss()">submit</button>
+    </div>
+
+    <script>
+        function oncss() {
+            document.getElementById("step").classList.remove("active")
+            document.getElementById("steps").classList.add("active")
+        }
+    </script>
+</body>
+</html>

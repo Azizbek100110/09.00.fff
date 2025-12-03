@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tun va kun</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            font-family: sans-serif;
+            transform: background0 0.5s, color 0.5s;
+        }
+        .header{
+            display: flex;
+            justify-content: flex-end;
+            padding: 20px;
+            background-color: transparent;
+        }
+        #toggleMode{
+            width: 50px;
+            height: 50px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .content{
+            text-align: center;
+            padding: 100px 20px;
+            font-size: 2rem;
+        }
+        .dark-mode{
+            background-color: black;
+            color: white;
+        }
+        .light-mode{
+            background-color: white;
+            color: black;
+        }
+        
+    </style>
+</head>
+<body class="light-mode">
+    <div class="header">
+        <img id="toggleMode" src="./quyosh.jpg" alt="mode icon" title="Rejimni almashtirish">
+    </div>
+
+
+    <div class="content">
+        <p>tun va kun rejimini sinab ko'ring! </p>
+    </div>
+
+
+
+    <script>
+        const body = document.body;
+        const toggleBtn = document.getElementById("toggleMode");
+
+        let isDark = false;
+
+        toggleBtn.addEventListener("click", ()=>{
+            isDark=! isDark
+            if(isDark){
+                body.classList.remove("light-mode");
+                body.classList.add("dark-mode");
+                toggleBtn.src = "/tunkun/oy.jpg";
+            }
+            else{
+                body.classList.remove("dark-mode");
+                body.classList.add("light-mode");
+                toggleBtn.src = "/tunkun/quyosh.jpg";
+            }
+        })
+    </script>
+</body>
+</html>

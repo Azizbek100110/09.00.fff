@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+    
+    <form class="container">
+        <h2 class="heading">Sign Up</h2>
+        <div class="steps-container">
+            <hr>
+            <hr class="active">
+            <div class="steps"><i class="fa-solid fa-user"></i></div>
+            <div class="steps"><i class="fa-solid fa-envelope"></i></div>
+            <div class="steps"><i class="fa-solid fa-key"></i></div>
+            <div class="steps"><i class="fa-solid fa-trophy"></i></div>
+        </div>
+        
+        <div class="input-slide-contianer">
+            <scroller>
+                <div class="input-slide">
+                <h3>Foydalanuvchi nomi</h3>
+                <p><i>Foydalanuvchi nomi sizning onlayn shaxsingiz</i></p>
+                <ul class="rules">
+
+                    <li>Sizning foydalanuvchi nomingiz faqat harflar, raqamlar, pastki chiziqlar yoki defislarni o'z ichiga olishi kerak </li><li>Bo'sh joylar yoki maxsus belgilarga ruxsat etilmaydi.</li>
+                    <li>Sizning foydalanuvchi nomingiz haqoratli yoki qo'pol so'zlarni o'z ichiga olmasligi kerak.</li>
+                </ul>
+                <input type="text" placeholder="Type your username Here" name="username" class="username">
+                <div class="full-name"><input type="text" placeholder="First Name" name="firstname">
+                    <input type="text" name="lastname" class="lastname" placeholder="Last Name"></div>
+                <button class="button-nex" onclick="NextSlide(1)">Next</button>
+            </div>
+            <div class="input-slide user-detail">
+                <h3>Email</h3>
+                <p><i>Email is the gateway to your digital life</i></p>
+                <ul class="rules">
+                    <li>Please enter valid email in the format "example@example.com".</li>
+                    <li>Sizning elektron pochta manzilingizdan hech qachon ruxsatsiz maqsadlarda foydalanmaymiz.</li>
+                    <li>Iltimos, boshqa birovga tegishli bo'lgan elektron pochta manzilidan foydalanmang</li>
+                    <li>Iltimos, shaxsiy ma'lumotlarni o'z ichiga olgan elektron pochta manzilidan foydalanmang.</li>
+                </ul>
+                <input type="email" name="email" class="email" placeholder="Email">
+ 
+                
+                <button class="button-nex" onclick="NextSlide(2)">Next</button>
+            </div>
+            <div class="input-slide password-slide">
+                <h3>Password</h3>
+                <p><i>Hisobingizni kuchli parol bilan himoyalang.</i></p>
+                <ul class="rules">
+                    <li>Katta va kichik harflar, raqamlar va maxsus belgilarning aralashmasidan foydalaning..</li>
+                    <li>Ommabop yoki osongina taxmin qilinadigan parollardan foydalanishdan saqlaning</li>
+                    <li>Shaxsiy ma'lumotlardan foydalanmang.</li>
+                </ul>
+                <input type="password" name="password" class="password" placeholder="Password">
+                <input type="password" name="confirm-password" class="confirm-password" placeholder="Confirm Your Password">
+                <button class="button-nex" onclick="NextSlide(3)">Next</button>
+            </div>
+            <div class="input-slide finish-slide">
+                <h3>Rahmat! 😊</h3>
+                <p><i>Ajoyib! Ro'yxatdan o'tish jarayonini muvaffaqiyatli yakunlaganingiz bilan tabriklayman! Endi siz platformaning barcha imkoniyatlaridan foydalanishingiz mumkin. Agar biron bir savolingiz bo'lsa yoki yordam kerak bo'lsa, har doim murojaat qilishingiz mumkin.</i></p>
+                <ul class="rules">
+                <li>Ma'lumotlaringizni yuborishdan oldin, iltimos, kiritilgan barcha tafsilotlarning to'g'ri ekanligiga bir daqiqa vaqt ajrating. </li>
+                <li> Biz foydalanuvchilarimizning shaxsiy hayoti va xavfsizligiga juda jiddiy qaraymiz, shuning uchun taqdim etilgan barcha ma'lumotlarning aniq va dolzarb bo'lishi muhimdir.</li> 
+                <li>Hamma narsa joyida ekanligiga ishonch hosil qilganingizdan so'ng, shunchaki 'Yuborish' tugmasini bosing.</li>
+                </ul> 
+              
+                <button type="submit" class="button-nex" disabled>Sumbit</button>
+            </div>
+        </scroller> 
+        </div>
+      <button class="GoBack" onclick="GoBack()"><i class="fa-solid fa-arrow-left"></i></button> 
+    </form>
+    <script src="./script.js"></script>
+</body>
+</html>

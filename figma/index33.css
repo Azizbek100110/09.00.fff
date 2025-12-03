@@ -1,0 +1,373 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Monserrat", sans-serif;/**/
+}
+a{
+    text-decoration: none;
+}
+button{
+    border: none;
+}
+.container{
+    width: 1440px;
+    margin: 0 auto;
+}
+header{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(./rasm/hero-2-cover\ sec-.png);
+    background-repeat: no-repeat;
+    background-size: cover; /* */
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 85px 20px 0px ;
+}
+.nav-left{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 76px;
+}
+.logo{
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: 0.1px;
+    color: #fff;
+}
+.nav-links{
+    display: flex;
+    list-style-type: none;
+    gap: 21px;
+}
+.nav-links li a{
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    text-align: center;
+    color: #fff;
+}
+.nav-right{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 45px;
+    left: 515px;
+
+}
+.nav-right .login{
+    color: #fff;
+    text-align: right;
+    font-weight: 700px;
+    font-size: 14px;
+    line-height: 22px;
+    letter-spacing: 0.2px;
+}
+.nav-right .nav-btn{
+    width: 138px;
+    height: 52px;
+    border-radius: 5px;
+    background: #96BB7C;
+    font-size: 14px;
+    line-height: 52px;
+    color: #fff;
+    text-transform: uppercase;
+}
+.nav-right .nav-btn i{
+    width: 12px;
+    height: 10px;
+    margin-left: 15px;
+}
+.hero{
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 36.5px  ;
+    margin-top: 110px;
+    row-gap: 40px;
+}
+.hero h5{
+    max-width: 628px;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 24px;
+    color: #96BB7C;
+    letter-spacing: 0.1px;
+}
+.hero h1{
+    font-weight: 700;
+    font-size: 58px;
+    line-height: 80px;
+    letter-spacing: 0.2;
+    display: flex; 
+    text-align: center;
+    justify-content: center;
+    width: 628px;
+    height: 160px;
+}
+.hero h4{
+    width: 536px;
+    height: 60px;
+font-size: 20px;
+font-weight: 500px;
+line-height: 30px;
+letter-spacing: 0.2px;
+text-align: center;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.hero button{
+    background: #96BB7C;
+    color: #fff;
+    text-transform: unset ;
+    border-radius: 5px;
+    padding: 15px 40px;
+    top: 15px;
+    right: 40px;
+    bottom: 15px;
+    left: 40px;
+    gap: 10px;
+}
+.section-subtitile{
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    color: #96BB7C;
+
+}
+.section-title{
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 50px;
+    letter-spacing: 0.2px;
+    color: #252B42;
+    gap: 10px 0;
+}
+.section-desc{
+    width: 463px;
+    height: 40px;
+    line-height: 20px;
+    font-size: 14px;
+    color: #737373;
+    letter-spacing: 0.2;
+}
+.packages{
+    justify-content: center;
+}
+.packages-bot{
+    margin-top: 112px;
+}
+.packages-bottom{
+    margin-top: 110px;
+    margin-bottom: 192px;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+.packages-card{
+    display: flex;
+    flex-direction: column;
+    width: 241px;
+    row-gap: 30px;
+    padding: 35px 45px;
+    box-shadow: 0px 13px 19px black;
+    align-items: start;
+}
+.packages-card .card-img{
+    background: #EFF8ED;
+    padding: 22px 19px 22px 19px;
+    border-radius: 10px;
+}
+.packages-card:nth-child(2) .card-img{
+    background: #DDF4FF;
+}
+.packages-card:nth-child(3) .card-img{
+    background: #FFFFF1;
+}
+.packages-card:nth-child(4) .card-img{
+    background: #FFF2F3;
+}
+.packages-card h5{
+font-size: 16px;
+font-weight: 700;
+line-height: 24px;
+letter-spacing: 0.10000000149011612px;
+text-align: left;
+text-underline-position: from-font;
+text-decoration-skip-ink: none;
+
+}
+.packages-card .red-line{
+    width: 50px;
+    height: 2px;
+    background: #E74040;
+}
+.packages-card p{
+    width: 132px;
+    height: 60px;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+letter-spacing: 0.20000000298023224px;
+color: #737373;
+}
+.packages-card:hover{
+    background-color:#96BB7C;
+    cursor: pointer;
+}
+.packages-card:hover h5, .packages-card:hover p{
+    color: #fff;
+}
+.education{
+    justify-content: space-between;
+    display: flex;
+    padding: 160px 197px ;
+    align-items: center;
+}
+.rasmlar{
+    position: relative;
+    gap: 30px;
+}
+.education .girl{
+    margin-left: 105px;
+}
+.education .rasm{
+    position: absolute;
+    top: 80px;
+    left: 390px;
+}
+.education .soya{
+    position: absolute;
+    top: 20px;
+    left: 125px;
+    z-index: -1;
+}
+.education .grafik{
+ position: absolute;
+top: 138px;
+left: 10px;
+
+
+}
+.get{
+    display: flex;
+    flex-direction: column;
+    width: 243px;
+    gap: 35px;
+}
+.get .chiziq{
+    width: 94px;
+    height: 7px;
+    background-color: #E74040;
+    
+}
+.get h2{
+    width: 243px;
+height: 100px;
+font-weight: 700px;
+font-size: 40px;
+line-height: 50px;
+letter-spacing: 0.2px;
+}
+.get p{
+    width: 351px;
+    height: 60px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+    text-align: left;
+    text-decoration-skip-ink: none;
+    color: #737373;
+
+}
+.get h6{
+    width: 700px;
+    font-size: 14px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    color:#96BB7C;
+}
+.courses{
+    padding: 112px 195px;
+}
+.sales{
+    display: flex;
+    gap: 30px;
+    margin-top: 112px;
+    margin-bottom: 192px;
+}
+.sale{
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    width: 238px;
+    
+}
+.sal .s{
+    width: 52px;
+    height: 24px;
+    position:absolute;
+    top: 20px;
+    left: 20px;
+    border-radius: 3px;
+    right: 10px;
+    background: #E74040;
+    size: 14px;
+    padding-left: 10px;
+    padding-right: 10px;
+    color: #FFFFF1;
+    line-height: 24px;
+    text-align: center;
+    letter-spacing: 0.2px;
+
+}
+.rasmm{
+    position: absolute;
+    border-radius: 45px;
+    background-color: #FFF2F3;
+    width: 140px;
+    height: 40px;
+    top: 236px;
+    left: 49px;
+    gap: 10px;
+}
+/*
+.sal{
+    position: relative;
+    width: 238px;
+    height: 602px;
+}
+.s{
+    width: 52px;
+    height: 24px;
+    top: 20px;
+    left: 20px;
+    border-radius: 3px;
+    right: 10px;
+    left: 10px;
+    background: #E74040;
+    size: 14px;
+    line-height: 24px;
+    letter-spacing: 0.2px;
+    text-align: center;
+}
+.rasmm{
+    width: 140px;
+    height: 40px;
+    top: 236px;
+    left: 49px;
+    gap: 10px;
+}

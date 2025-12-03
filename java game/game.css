@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+#box{
+    width: 80px;
+    height: 100px;
+    /* background-color: rgb(36, 128, 0); */
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    border-radius: 10px;
+}
+#star, #bomb{
+    width: 30px;
+    height: 30px;
+    position: absolute;
+}
+#star{
+    background: gold;
+    border-radius: 50%;
+}
+#bomb{
+    background-color: red;
+    border-radius: 50%;
+}
+#info{
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    font-size: 18px;
+    background: whitesmoke;
+    padding: 8px 12px;
+    border-radius: 8px;
+    box-shadow: 0 0 5px gray;
+}
